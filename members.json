@@ -1,0 +1,52 @@
+[
+  {
+    "id": "chandre",
+    "name": "Chandre Gowda S N",
+    "role": "Computer Science Student",
+    "location": "Bengaluru, India",
+    "photo": "https://api.dicebear.com/6.x/identicon/svg?seed=Chandre",
+    "summary": "CSE student with experience in web dev and networking.",
+    "experience": [
+      { "title": "Frontend Developer (training)", "company": "Infosys", "period": "2024", "desc": "Front-end web developer program; built responsive UI." }
+    ],
+    "skills": ["HTML", "CSS", "Java", "C", "MySQL", "Networking"],
+    "education": "B.E. CSE — Sapthagiri College",
+    "email": "chandre@example.com",
+    "phone": "+91-90000-00000",
+    "pdf": "pdfs/chandre_resume.pdf"
+  },
+  {
+    "id": "hugara",
+    "name": "Hugara Renukaprasad",
+    "role": "Computer Science Student",
+    "location": "Bengaluru, India",
+    "photo": "https://api.dicebear.com/6.x/identicon/svg?seed=Hugara",
+    "summary": "Aspiring software engineer focused on AI & steganography projects.",
+    "experience": [
+      { "title": "AI Resume Ranker", "company": "", "period": "2024", "desc": "Built AI-powered resume ranking with client-side parsing." },
+      { "title": "LSB Steganography", "company": "", "period": "2023", "desc": "Java-based LSB steganography tool." }
+    ],
+    "skills": ["Python", "Java", "C", "MySQL", "MongoDB"],
+    "education": "B.E. CSE — Sapthagiri College (CGPA: 9.16)",
+    "email": "hugar.renuka.prasad@gmail.com",
+    "phone": "+91-9611663489",
+    "pdf": "pdfs/hugara_resume.pdf"
+  },
+  {
+    "id": "shashank",
+    "name": "G Shashank",
+    "role": "Computer Science Student",
+    "location": "Bengaluru, India",
+    "photo": "https://api.dicebear.com/6.x/identicon/svg?seed=Shashank",
+    "summary": "Fresher with projects in AI resume ranking and SDN-based traffic controllers.",
+    "experience": [
+      { "title": "AI Resume Ranking System", "company": "", "period": "2024", "desc": "Java Spring Boot + React resume ranking system." },
+      { "title": "SDN Traffic Controller", "company": "", "period": "2023", "desc": "Mininet + Ryu controller with congestion-aware routing." }
+    ],
+    "skills": ["Java", "Networking", "Python", "React"],
+    "education": "B.E. CSE — Sapthagiri College (CGPA: 8.68)",
+    "email": "shashankgururaja@gmail.com",
+    "phone": "+91-8073910478",
+    "pdf": "pdfs/shashank_resume.pdf"
+  }
+]
